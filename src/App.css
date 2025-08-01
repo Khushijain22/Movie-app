@@ -1,0 +1,96 @@
+body {
+  background-color: rgb(30, 13, 46);
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  height: 100vh;
+}
+
+.logo-size {
+  height: 120px;
+  margin-bottom: 20px;
+}
+
+.font-size {
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.heading {
+  font-size: 45px;
+}
+
+.input-field {
+  outline: none;
+  height: 50px;
+  width: 300px;
+  font-size: 20px;
+  border-radius: 3px;
+  background-color: #4a0a5c;
+  color: white;
+  border: none;
+  padding: 0 15px;
+}
+
+.input-field::placeholder {
+  color: #e5d9fa;
+}
+
+.search-button {
+  border-radius: 3px;
+  font-size: 20px;
+  color: white;
+  background-color: #4a0a5c;
+  cursor: pointer;
+  border: none;
+  padding: 0 20px;
+  transition: background-color 0.3s ease;
+}
+
+.search-button:hover {
+  background-color: #4a0a5c;
+  font-size: 20px;
+  color: #4a0a5c;
+  background-color: #cb3af3;
+}
+
+.heading-color {
+  color: #bf9aff;
+}
+
+.movie-card {
+  height: 280px;
+  width: auto;
+}
+
+.card-bg {
+  background-color: #4a0a5c;
+}
+
+.text-over-flow {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-clamp: 1;
+}
+
+.single-poster {
+  height: 500px;
+}
+
+.text-grey {
+  color: rgb(149, 149, 149);
+  font-weight: 500;
+}
+
+.text-yellow {
+  color: yellow;
+}
